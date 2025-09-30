@@ -18,7 +18,8 @@ public class WeatherApp {
                 "Chicago,US",
                 "Saint Louis,US",
                 "Los Angeles,US",
-                "New York,US"
+                "New York,US",
+                "Miami, US"
         );
 
         Scanner in = new Scanner(System.in);
